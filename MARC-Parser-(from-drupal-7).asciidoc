@@ -1,4 +1,4 @@
-`<?php
+<?php
 
 /**
  * @file
@@ -354,4 +354,4 @@ class FeedsMarcParser extends FeedsParser {
     }
     return $value;
   }
-}`
+}
